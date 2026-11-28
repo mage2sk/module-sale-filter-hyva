@@ -4,6 +4,8 @@ Hyva companion module for the Panth Sale Filter extension. It renders the option
 
 Product page: [Magento 2 Sale Filter Hyva](https://kishansavaliya.com/magento-2-sale-filter-hyva.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Hyva template `Panth_SaleFilterHyva::layer/filter/sale.phtml` (list class `panth-salefilter-hyva`) for the sale filter options, styled with Tailwind CSS utility classes. It is wired in the Hyva layout handles `hyva_catalog_category_view` and `hyva_catalogsearch_result_index`, so it renders on Hyva category and search result pages. No jQuery or RequireJS code is shipped.
