@@ -113,7 +113,7 @@ If a theme override references this module's template, remove it first. Removing
 ## Support
 
 - Product page: [Magento 2 Sale Filter Hyva](https://kishansavaliya.com/magento-2-sale-filter-hyva.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-sale-filter-hyva/issues)
 
